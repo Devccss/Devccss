@@ -1,20 +1,19 @@
 ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ 
 ## Habilidades
-![Html](https://skillicons.dev/icons?i=html "Html")
-![CSS](https://skillicons.dev/icons?i=css "CSS")
-![JS](https://skillicons.dev/icons?i=js "JS")
-![Nestjs](https://skillicons.dev/icons?i=nestjs "Nestjs")
-![Nextjs](https://skillicons.dev/icons?i=nextjs "Nextjs")
-![Astro](https://skillicons.dev/icons?i=astro "Astro")
-![Kotlin](https://skillicons.dev/icons?i=kotlin "Kotlin")
-![Docker](https://skillicons.dev/icons?i=docker "Docker")
-![Postgres](https://skillicons.dev/icons?i=postgres "Postgres SQL")
+### Lenguajes de programación
+[![My Skills](https://skillicons.dev/icons?i=html,css,js,ts,kotlin,py&perline=10)](https://skillicons.dev)
+### IA
+[![My Skills](https://skillicons.dev/icons?i=pytorch,tensorflow)](https://skillicons.dev)
+<img src="https://github.com/Devccss/Devccss/blob/bffed0e53b4dce6ec6f040502b0b086ba6b24449/Images/opencode.svg" alt="opencode" width="50" />
+<img src="https://github.com/Devccss/Devccss/blob/5af72998c9f5a4f1655a09c7a556ece2c3595e43/Images/googlecolab.svg" alt="googlecolab" width="50" />
+<img src="https://github.com/Devccss/Devccss/blob/5af72998c9f5a4f1655a09c7a556ece2c3595e43/Images/huggingface.svg" alt="huggingface" width="50" />
+
+### Herramientas y frameworks
+[![My Skills](https://skillicons.dev/icons?i=nestjs,nextjs,astro,docker)](https://skillicons.dev)
+### Bases de datos
+[![My Skills](https://skillicons.dev/icons?i=postgres,mongodb)](https://skillicons.dev)
 
 
-#### Programas:
-![Ps](https://skillicons.dev/icons?i=ps "PhotoShop")
-![Ai](https://skillicons.dev/icons?i=ai "AdobeIllustrator")
-![Figma](https://skillicons.dev/icons?i=figma "Figma")
 
 #### En proceso:
 ~~~
